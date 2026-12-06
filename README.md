@@ -45,3 +45,8 @@ The complete Excel workbook is available in this repository:
 
 ## Conclusion
 This project demonstrates how Microsoft Excel can be used to clean, analyze and visualize Netflix content and viewership data to generate meaningful business insights.
+
+
+<p align="center">
+  <img src="Dashboard_Catalog.png" alt="Dashboard Catalog" width="100%">
+</p>

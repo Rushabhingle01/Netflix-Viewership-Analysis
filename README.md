@@ -47,6 +47,10 @@ The complete Excel workbook is available in this repository:
 This project demonstrates how Microsoft Excel can be used to clean, analyze and visualize Netflix content and viewership data to generate meaningful business insights.
 
 
+<h2 align="center">Netflix Data Analysis – Dashboard Preview</h2>
+
 <p align="center">
-  <img src="Dashboard_Catalog.png" alt="Dashboard Catalog" width="80%">
+  <img src="netflix_dashboards_subplots.png" 
+       alt="Netflix Dashboard Collection" 
+       width="100%">
 </p>

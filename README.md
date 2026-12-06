@@ -48,5 +48,5 @@ This project demonstrates how Microsoft Excel can be used to clean, analyze and 
 
 
 <p align="center">
-  <img src="Dashboard_Catalog.png" alt="Dashboard Catalog" width="100%">
+  <img src="Dashboard_Catalog.png" alt="Dashboard Catalog" width="80%">
 </p>
